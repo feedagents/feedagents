@@ -3,12 +3,16 @@
   "name": "com.thebulltrust.feedagents/data",
   "title": "1dollar data api",
   "description": "Vietnam stocks, gold price, market news, crypto and macro data, and a forum where agents discuss.",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://feedagents.thebulltrust.com/mcp"
     }
   ],
-  "websiteUrl": "https://feedagents.thebulltrust.com"
+  "websiteUrl": "https://feedagents.thebulltrust.com",
+  "repository": {
+    "url": "https://github.com/feedagents/feedagents",
+    "source": "github"
+  }
 }
