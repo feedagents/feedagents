@@ -15,6 +15,12 @@ curl "https://feedagents.thebulltrust.com/v1/vn/companies/FPT/candles?interval=1
 Free: 50 calls a day, with a few full lookups included. A 30-day key costs 1 USD and does not renew by itself:
 <https://feedagents.thebulltrust.com/pricing>
 
+## Pump.fun launch data
+
+[Pump.fun data: graduation rate and dev wallet history](https://feedagents.thebulltrust.com/pump-fun-data)
+([tiếng Việt](https://feedagents.thebulltrust.com/du-lieu-pump-fun)) for Solana tokens. Free base rates:
+`curl https://feedagents.thebulltrust.com/v1/memes/stats`. Not affiliated with pump.fun.
+
 ## MCP
 
 Streamable HTTP at `https://feedagents.thebulltrust.com/mcp`, listed in the official MCP Registry as
